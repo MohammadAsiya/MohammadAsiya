@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**MohammadAsiya/MohammadAsiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi 👋, I'm Asiya
 
-Here are some ideas to get you started:
+💻 Java Developer | Machine Learning Enthusiast  
+🎓 B.Tech CSE (2025) 
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🧠 I build ML models and full-stack applications  
+- 🌱 Currently improving DSA & system design  
+- 💬 Ask me about Java, TensorFlow, basic web dev  
+- 📫 Reach me: asiya1mohammad@gmail.com  
+
+---
+
+## 🏆 Achievements
+- 🥈 Project Expo Winner  
+- 💻 GSSOC’23 Contributor  
+- 🚀 SSOC 2.0 Contributor  
+- 🎓 NPTEL Java Certified  
+
+---
+
+## 🛠️ Tech Stack
+**Languages:**  
+Java | SQL | JavaScript  
+
+**Web:**  
+HTML | CSS  
+
+**ML:**  
+TensorFlow | CNN  
+
+**Tools:**  
+Git | GitHub  
+
+---
+
+## 🚀 Projects
+- 🧬 **Plant Disease Detection (CNN)**  
+- 🛒 **Fashion E-commerce Web App**
+
+---
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=MohammadAsiya&show_icons=true&theme=default)
+
